@@ -36,3 +36,5 @@ export default function QuoteCard({ quote, author, role, company, className = ''
   );
 }
 
+
+

@@ -36,11 +36,11 @@ export default function Home() {
           <p className="text-xl sm:text-2xl text-neutral-600 dark:text-neutral-400 mb-4 leading-relaxed">
             {siteContent.subheadline}
           </p>
-          <p className="text-sm text-neutral-500 dark:text-neutral-500 mb-8 italic">
+          <p className="text-sm text-neutral-500 dark:text-neutral-500 mb-2 italic">
             {siteContent.credibilityLine}
           </p>
-          <div className="mb-6">
-            <p className="text-sm text-neutral-600 dark:text-neutral-400 mb-4">
+          <div className="mb-4">
+            <p className="text-sm text-neutral-600 dark:text-neutral-400">
               {siteContent.dates.formatted} • {siteContent.duration} • {siteContent.time}
             </p>
           </div>
@@ -204,11 +204,11 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 8. What You'll Be Able to Do */}
+      {/* 8. Outcome (After 2 days) */}
       <Section id="what-youll-do" background="muted">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-3xl sm:text-4xl font-bold text-neutral-900 dark:text-neutral-100 mb-8 text-center">
-            What You'll Be Able to Do
+            Outcome (After 2 days)
           </h2>
           <Card padding="lg">
             <ul className="space-y-4">
@@ -242,11 +242,11 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 10. Program Format & Structure */}
+      {/* 10. Program Format */}
       <Section id="program-format" background="muted">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl sm:text-4xl font-bold text-neutral-900 dark:text-neutral-100 mb-12 text-center">
-            Program Format & Structure
+            Program Format
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             <Card padding="lg" hover>

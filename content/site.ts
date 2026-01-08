@@ -51,7 +51,7 @@ export interface SiteContent {
 export const siteContent: SiteContent = {
   programName: "AI-First Fresher",
   headline: "Use AI the way professionals are expected to — in interviews & on the job",
-  subheadline: "Learn to use AI tools responsibly—explain your process clearly in interviews and on the job.",
+  subheadline: "Learn to use AI tools responsibly—explain your process clearly in interviews & on the job.",
   dates: {
     start: "24 Jan 2026",
     end: "25 Jan 2026",
@@ -115,21 +115,19 @@ This program exists to help you build exactly that skill.`,
     "Getting hired faster by showing real, explainable work — not just certificates"
   ],
   day1: {
-    title: "Setting Up and Getting Started",
+    title: "From idea to plan",
     topics: [
-      "How working developers actually use AI coding tools",
-      "Setting up your environment (free tools, no expensive software)",
-      "Writing prompts that generate useful code (not just any code)",
-      "Hands-on: Build your first feature using AI assistance"
+      "Pick a simple product idea and brainstorm user flow and features",
+      "Define the MVP (must-have vs nice-to-have) and write a build plan",
+      "Set up a Git repo, basic structure, and choose a stack and hosting option"
     ]
   },
   day2: {
-    title: "Building Real Projects",
+    title: "Build and deploy",
     topics: [
-      "Debugging and fixing errors with AI help",
-      "Refactoring and improving code quality",
-      "Building a complete project end-to-end",
-      "Integrating AI tools into your daily workflow"
+      "Build MVP features with AI-assisted coding and a simple debugging checklist",
+      "Test core flows (manual checklist and basic edge cases), then deploy",
+      "Document the repo and prepare an interview-ready walkthrough"
     ]
   },
   employerQuotes: [
